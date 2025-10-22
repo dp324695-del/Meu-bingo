@@ -1,0 +1,88 @@
+html {
+    height: 100%; 
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    /* ALTERAÇÃO 1: Usar 'center' para apertar os elementos no centro (menos espaço vertical) */
+    justify-content: center; 
+    
+    height: 100vh; 
+    margin: 0;
+    padding: 0;
+    
+    background-color: white; 
+    color: black;            
+}
+
+/* Estilo para o título */
+h1 {
+    font-size: 2.5em;
+    color: #000; 
+    margin-bottom: 10px; /* Reduzido o espaço abaixo do título */
+    margin-top: 10px; /* Adicionado um pequeno espaço no topo, se necessário */
+}
+
+/* Estilo para a caixa de entrada (input) */
+#numeroInput {
+    padding: 8px; /* Ligeiramente reduzido */
+    font-size: 1.1em; /* Ligeiramente reduzido */
+    margin-bottom: 15px; /* Reduzido o espaço abaixo do input */
+    width: 250px; /* Ligeiramente mais estreito */
+    text-align: center;
+    border: 2px solid #ccc;
+    color: black;
+}
+
+/* Número GRANDE */
+#numeroGrande {
+    font-size: 12em; 
+    font-weight: bold;
+    color: black;
+    min-height: 150px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px; /* Reduzido o espaço abaixo do número grande */
+    transition: font-size 0.3s ease-out;
+}
+
+/* Estilo para a seção de números salvos */
+#numerosSalvosContainer {
+    width: 95%; /* Aumentado para 95% para usar mais a largura da tela */
+    max-width: 900px; 
+    text-align: center;
+    border-top: 2px solid #ccc;
+    padding-top: 10px; /* Reduzido o padding no topo da seção */
+}
+
+#numerosSalvosContainer h2 {
+    font-size: 1.1em; /* Ligeiramente reduzido */
+    color: #555;
+    margin-bottom: 10px; /* Reduzido o espaço abaixo do subtítulo */
+}
+
+/* Estilo para os números salvos (1.5em e menos espaçados) */
+#numerosSalvos {
+    font-size: 1.5em; 
+    color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px; /* ALTERAÇÃO 2: Reduzido o espaço entre os números (antes 20px) */
+    padding: 5px; /* Reduzido o padding interno */
+}
+
+.numero-salvo {
+    padding: 5px 10px; /* ALTERAÇÃO 3: Reduzido o espaço DENTRO da caixinha (antes 10px 18px) */
+    border: 1px solid #aaa; 
+    border-radius: 6px; /* Ligeiramente reduzido o arredondamento */
+    background-color: #f9f9f9;
+    margin: 4px; /* ALTERAÇÃO 4: Reduzido o espaço ENTRE as caixinhas (antes 8px) */
+}
